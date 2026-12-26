@@ -15,7 +15,10 @@
 				"m_A": { "type": "float32", "value": 0.4000000059604645 }
 			},
 			"events": {
-				"Lerp": { "JacketSleave_DiffuseAlbedo": ["feedf43a6c550096"], "Shirt_DiffuseAlbedo": ["feedf43a6c550096"] }
+				"Lerp": {
+					"JacketSleave_DiffuseAlbedo": ["feedf43a6c550096"],
+					"Shirt_DiffuseAlbedo": ["feedf43a6c550096"]
+				}
 			}
 		},
 		"f8560475187347fc": {
@@ -29,7 +32,10 @@
 				"m_B": { "type": "float32", "value": 0.20000000298023224 }
 			},
 			"events": {
-				"Lerp": { "Jacket_RoughnessMin": ["feedf43a6c550096"], "JacketSleave_RoughnessMin": ["feedf43a6c550096"] }
+				"Lerp": {
+					"Jacket_RoughnessMin": ["feedf43a6c550096"],
+					"JacketSleave_RoughnessMin": ["feedf43a6c550096"]
+				}
 			}
 		},
 		"f71e3e0eef7b1a46": {
@@ -76,7 +82,9 @@
 				"m_fT": { "type": "float32", "value": 0 },
 				"m_A": { "type": "float32", "value": 20 }
 			},
-			"events": { "Lerp": { "Jacket_DiffuseAlbedo": ["feedf43a6c550096"] } }
+			"events": {
+				"Lerp": { "Jacket_DiffuseAlbedo": ["feedf43a6c550096"] }
+			}
 		},
 		"fe00fee5b2673a60": {
 			"parent": "061fccbd164422a2",
@@ -92,18 +100,41 @@
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
-					"value": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -0, "y": 0, "z": -0 } }
+					"value": {
+						"position": { "x": 0, "y": 0, "z": 0 },
+						"rotation": { "x": -0, "y": 0, "z": -0 }
+					}
 				},
 				"Diffuse_Saturation_01_Value_op": {
 					"type": "IRenderMaterialEntity.EModifierOperation",
 					"value": "eReplace"
 				},
-				"Diffuse_Saturation_01_Value": { "type": "float32", "value": 0.10000000149011612 },
-				"ConstantVector1D_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_01_Value": { "type": "float32", "value": 0.20000000298023224 },
-				"ConstantVector1D_04_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"Clients": { "type": "TArray<SEntityTemplateReference>", "value": ["adaf27d0aaa39940"], "postInit": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "061fccbd164422a2", "postInit": true }
+				"Diffuse_Saturation_01_Value": {
+					"type": "float32",
+					"value": 0.10000000149011612
+				},
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 0.20000000298023224
+				},
+				"ConstantVector1D_04_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["adaf27d0aaa39940"],
+					"postInit": true
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "061fccbd164422a2",
+					"postInit": true
+				}
 			}
 		},
 		"adaf27d0aaa39940": {
@@ -120,14 +151,23 @@
 					}
 				}
 			},
-			"inputForwardings": { "ConstantVector1D_04_Value": { "ConstantVector1D_04_Value": ["759ae44766bc9397"] } }
+			"inputForwardings": {
+				"ConstantVector1D_04_Value": {
+					"ConstantVector1D_04_Value": ["759ae44766bc9397"]
+				}
+			}
 		},
 		"6f297c030d779977": {
 			"parent": "061fccbd164422a2",
 			"name": "Gloves_Leather",
 			"factory": "[assembly:/_pro/characters/templates/_part_library/male_apparel/male_reg_apparel_hands.template?/gloves_leather.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/characters/templates/_part_library/male_apparel/male_reg_apparel_hands.template?/gloves_leather.entitytemplate].pc_entityblueprint",
-			"properties": { "Diffuse_Color_01_Value": { "type": "SColorRGB", "value": "#2e2e2e" } }
+			"properties": {
+				"Diffuse_Color_01_Value": {
+					"type": "SColorRGB",
+					"value": "#2e2e2e"
+				}
+			}
 		},
 		"061fccbd164422a2": {
 			"parent": null,
@@ -135,12 +175,19 @@
 			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zlinkedproxyentity.class].entitytype,[modules:/zclothcharacterentity.class].entitytype,[modules:/zheroidlenetworkaspect.class].entitytype).pc_entitytype",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zlinkedproxyentity.class].entitytype,[modules:/zclothcharacterentity.class].entitytype,[modules:/zheroidlenetworkaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
-				"m_ResourceID": { "type": "ZRuntimeResourceID", "value": null },
+				"m_ResourceID": {
+					"type": "ZRuntimeResourceID",
+					"value": null
+				},
 				"m_fLODScale": { "type": "float32", "value": 1 },
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 38.87474, "y": 7.033601, "z": 0 },
+						"position": {
+							"x": 38.87474,
+							"y": 7.033601,
+							"z": 0
+						},
 						"rotation": { "x": -0, "y": 0, "z": -0 }
 					}
 				},
@@ -151,32 +198,78 @@
 						"type": "normal"
 					}
 				},
-				"m_bUsePerVertexStiffness": { "type": "bool", "value": true },
-				"m_LocalColliders": { "type": "TArray<SEntityTemplateReference>", "value": [] },
-				"m_bGlobalCollidersEnabled": { "type": "bool", "value": false },
+				"m_bUsePerVertexStiffness": {
+					"type": "bool",
+					"value": true
+				},
+				"m_LocalColliders": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": []
+				},
+				"m_bGlobalCollidersEnabled": {
+					"type": "bool",
+					"value": false
+				},
 				"m_fDamping": { "type": "float32", "value": 1 },
 				"m_fBendStiffness": { "type": "float32", "value": 1 },
-				"m_bUsePerVertexDamping": { "type": "bool", "value": true },
+				"m_bUsePerVertexDamping": {
+					"type": "bool",
+					"value": true
+				},
 				"m_fShearStiffness": { "type": "float32", "value": 1 },
-				"m_bUseSkinningPosNormalConstrains": { "type": "bool", "value": true },
-				"m_bUseSkinningNegNormalConstrains": { "type": "bool", "value": true },
+				"m_bUseSkinningPosNormalConstrains": {
+					"type": "bool",
+					"value": true
+				},
+				"m_bUseSkinningNegNormalConstrains": {
+					"type": "bool",
+					"value": true
+				},
 				"m_nIterations": { "type": "uint32", "value": 2 },
 				"m_fFrequency": { "type": "float32", "value": 90 },
 				"m_vTranslationScale": {
 					"type": "SVector3",
-					"value": { "x": 0.10000000149011612, "y": 0.10000000149011612, "z": 0.10000000149011612 }
+					"value": {
+						"x": 0.10000000149011612,
+						"y": 0.10000000149011612,
+						"z": 0.10000000149011612
+					}
 				},
-				"m_vGravity": { "type": "SVector3", "value": { "x": 0, "y": 0, "z": -13 } },
+				"m_vGravity": {
+					"type": "SVector3",
+					"value": { "x": 0, "y": 0, "z": -13 }
+				},
 				"m_fLODOffset": { "type": "float32", "value": 100 },
 				"m_fDragConstant": { "type": "float32", "value": 1 },
-				"m_eStretchConstrainType": { "type": "EClothStretchConstrainType", "value": "eClothBendConstrainType_LRA" },
-				"m_fAngularVelocityThreshold": { "type": "float32", "value": 60 },
-				"m_eRootBone": { "type": "BoneId.Enum", "value": "PELVIS" },
-				"m_bEnableAngularVelocityScale": { "type": "bool", "value": true },
-				"m_eBendConstrainType": { "type": "EClothBendConstrainType", "value": "eClothBendConstrainType_Triangle" },
-				"m_pIdleAnimNetworkEntity": { "type": "SEntityTemplateReference", "value": "f71e3e0eef7b1a46" },
+				"m_eStretchConstrainType": {
+					"type": "EClothStretchConstrainType",
+					"value": "eClothBendConstrainType_LRA"
+				},
+				"m_fAngularVelocityThreshold": {
+					"type": "float32",
+					"value": 60
+				},
+				"m_eRootBone": {
+					"type": "BoneId.Enum",
+					"value": "PELVIS"
+				},
+				"m_bEnableAngularVelocityScale": {
+					"type": "bool",
+					"value": true
+				},
+				"m_eBendConstrainType": {
+					"type": "EClothBendConstrainType",
+					"value": "eClothBendConstrainType_Triangle"
+				},
+				"m_pIdleAnimNetworkEntity": {
+					"type": "SEntityTemplateReference",
+					"value": "f71e3e0eef7b1a46"
+				},
 				"m_bRandomStartState": { "type": "bool", "value": true },
-				"m_fWindConstant": { "type": "float32", "value": 0.10000000149011612 },
+				"m_fWindConstant": {
+					"type": "float32",
+					"value": 0.10000000149011612
+				},
 				"m_aBodyParts": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": [
@@ -201,10 +294,19 @@
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
-					"value": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -0, "y": 0, "z": -0 } }
+					"value": {
+						"position": { "x": 0, "y": 0, "z": 0 },
+						"rotation": { "x": -0, "y": 0, "z": -0 }
+					}
 				},
-				"ConstantVector1D_05_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_05_Value": { "type": "float32", "value": 0.5099999904632568 },
+				"ConstantVector1D_05_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_05_Value": {
+					"type": "float32",
+					"value": 0.5099999904632568
+				},
 				"Texture2D_01_enab": { "type": "bool", "value": true },
 				"Texture2D_01": {
 					"type": "ZRuntimeResourceID",
@@ -213,7 +315,10 @@
 						"type": "normal"
 					}
 				},
-				"Texture2DNormal_01_enab": { "type": "bool", "value": true },
+				"Texture2DNormal_01_enab": {
+					"type": "bool",
+					"value": true
+				},
 				"Texture2DNormal_01": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -229,9 +334,19 @@
 						"type": "normal"
 					}
 				},
-				"ConstantVector1D_04_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "061fccbd164422a2" },
-				"Clients": { "type": "TArray<SEntityTemplateReference>", "value": ["be208d6ed0facf5e"], "postInit": true }
+				"ConstantVector1D_04_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "061fccbd164422a2"
+				},
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["be208d6ed0facf5e"],
+					"postInit": true
+				}
 			}
 		},
 		"be208d6ed0facf5e": {
@@ -248,7 +363,11 @@
 					}
 				}
 			},
-			"inputForwardings": { "ConstantVector1D_04_Value": { "ConstantVector1D_04_Value": ["80f73720aaf2ca15"] } }
+			"inputForwardings": {
+				"ConstantVector1D_04_Value": {
+					"ConstantVector1D_04_Value": ["80f73720aaf2ca15"]
+				}
+			}
 		},
 		"100cd694f6c447a2": {
 			"parent": "061fccbd164422a2",
@@ -260,7 +379,9 @@
 				"m_fT": { "type": "float32", "value": 0 },
 				"m_B": { "type": "float32", "value": 0.4000000059604645 }
 			},
-			"events": { "Lerp": { "TieRoughnessMin": ["feedf43a6c550096"] } }
+			"events": {
+				"Lerp": { "TieRoughnessMin": ["feedf43a6c550096"] }
+			}
 		},
 		"5b897aa1f0ff6d66": {
 			"parent": "061fccbd164422a2",
@@ -274,7 +395,11 @@
 			"events": {
 				"Lerp": {
 					"ConstantVector1D_14_Value": ["668018eccf3c1d86"],
-					"ConstantVector1D_04_Value": ["be208d6ed0facf5e", "adaf27d0aaa39940", "fe00fee5b2673a60"],
+					"ConstantVector1D_04_Value": [
+						"be208d6ed0facf5e",
+						"adaf27d0aaa39940",
+						"fe00fee5b2673a60"
+					],
 					"Shirt_RoughnessMin": ["feedf43a6c550096"]
 				}
 			}
@@ -287,17 +412,44 @@
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
-					"value": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -0, "y": 0, "z": -0 } }
+					"value": {
+						"position": { "x": 0, "y": 0, "z": 0 },
+						"rotation": { "x": -0, "y": 0, "z": -0 }
+					}
 				},
-				"ConstantVector1D_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eLeave" },
-				"ConstantVector1D_01_Value": { "type": "float32", "value": 0.20000000298023224 },
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 0.20000000298023224
+				},
 				"Active": { "type": "bool", "value": true },
-				"ConstantVector1D_16_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_16_Value": { "type": "float32", "value": 0.5 },
-				"ConstantVector1D_03_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_03_Value": { "type": "float32", "value": 2 },
-				"ConstantVector1D_14_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_14_Value": { "type": "float32", "value": 0.05000000074505806 },
+				"ConstantVector1D_16_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_16_Value": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"ConstantVector1D_03_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_03_Value": {
+					"type": "float32",
+					"value": 2
+				},
+				"ConstantVector1D_14_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_14_Value": {
+					"type": "float32",
+					"value": 0.05000000074505806
+				},
 				"Texture2D_01_enab": { "type": "bool", "value": true },
 				"Texture2D_01": {
 					"type": "ZRuntimeResourceID",
@@ -306,16 +458,44 @@
 						"type": "normal"
 					}
 				},
-				"Diffuse_Color_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"Diffuse_Color_01_Value": { "type": "SColorRGB", "value": "#111111" },
-				"ConstantVector1D_13_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_13_Value": { "type": "float32", "value": 0 },
+				"Diffuse_Color_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"Diffuse_Color_01_Value": {
+					"type": "SColorRGB",
+					"value": "#111111"
+				},
+				"ConstantVector1D_13_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_13_Value": {
+					"type": "float32",
+					"value": 0
+				},
 				"Texture2D_03_enab": { "type": "bool", "value": true },
-				"ConstantVector1D_15_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_15_Value": { "type": "float32", "value": 7 },
-				"ConstantVector1D_06_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "061fccbd164422a2" },
-				"Clients": { "type": "TArray<SEntityTemplateReference>", "value": ["668018eccf3c1d86"], "postInit": true }
+				"ConstantVector1D_15_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_15_Value": {
+					"type": "float32",
+					"value": 7
+				},
+				"ConstantVector1D_06_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "061fccbd164422a2"
+				},
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["668018eccf3c1d86"],
+					"postInit": true
+				}
 			}
 		},
 		"668018eccf3c1d86": {
@@ -333,9 +513,15 @@
 				}
 			},
 			"inputForwardings": {
-				"ConstantVector1D_14_Value": { "ConstantVector1D_14_Value": ["49ade473909ab5f2"] },
-				"ConstantVector1D_06_Value": { "ConstantVector1D_06_Value": ["49ade473909ab5f2"] },
-				"ConstantVector1D_01_Value": { "ConstantVector1D_01_Value": ["49ade473909ab5f2"] }
+				"ConstantVector1D_14_Value": {
+					"ConstantVector1D_14_Value": ["49ade473909ab5f2"]
+				},
+				"ConstantVector1D_06_Value": {
+					"ConstantVector1D_06_Value": ["49ade473909ab5f2"]
+				},
+				"ConstantVector1D_01_Value": {
+					"ConstantVector1D_01_Value": ["49ade473909ab5f2"]
+				}
 			}
 		},
 		"0203cb4064bb68e8": {
@@ -344,7 +530,10 @@
 			"factory": "[assembly:/_pro/effects/templates/water/fx_water_hitman_wet_logic.template?/fx_hitman_wet_logic_character.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/effects/templates/water/fx_water_hitman_wet_logic.template?/fx_hitman_wet_logic_character.entitytemplate].pc_entityblueprint",
 			"properties": {
-				"HeadMaterialOverride": { "type": "TArray<SEntityTemplateReference>", "value": ["061fccbd164422a2"] },
+				"HeadMaterialOverride": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["061fccbd164422a2"]
+				},
 				"HeadMaterialToOverride": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -372,18 +561,41 @@
 			"factory": "[modules:/zcompositeentity.class].pc_entitytype",
 			"blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
 			"inputForwardings": {
-				"Jacket_RoughnessMin": { "ConstantVector1D_14_Value": ["feedcf78434001a7"] },
-				"Jacket_NormalBump": { "ConstantVector1D_06_Value": ["feedcf78434001a7"] },
-				"Jacket_DiffuseAlbedo": { "ConstantVector1D_01_Value": ["feedcf78434001a7"] },
-				"JacketSleave_RoughnessMin": { "ConstantVector1D_14_Value": ["feed9bd1a08bcb1f"] },
-				"JacketSleave_NormalBump": { "ConstantVector1D_06_Value": ["feed9bd1a08bcb1f"] },
-				"JacketSleave_DiffuseAlbedo": { "ConstantVector1D_01_Value": ["feed9bd1a08bcb1f"] },
-				"Shirt_RoughnessMin": { "ConstantVector1D_14_Value": ["feed8134bc7b685b"] },
-				"Shirt_NormalBump": { "ConstantVector1D_06_Value": ["feed8134bc7b685b"] },
-				"Shirt_DiffuseAlbedo": { "ConstantVector1D_01_Value": ["feed8134bc7b685b"] },
-				"TieRoughnessMin": { "ConstantVector1D_04_Value": ["feed9fb71859556e"] }
+				"Jacket_RoughnessMin": {
+					"ConstantVector1D_14_Value": ["feedcf78434001a7"]
+				},
+				"Jacket_NormalBump": {
+					"ConstantVector1D_06_Value": ["feedcf78434001a7"]
+				},
+				"Jacket_DiffuseAlbedo": {
+					"ConstantVector1D_01_Value": ["feedcf78434001a7"]
+				},
+				"JacketSleave_RoughnessMin": {
+					"ConstantVector1D_14_Value": ["feed9bd1a08bcb1f"]
+				},
+				"JacketSleave_NormalBump": {
+					"ConstantVector1D_06_Value": ["feed9bd1a08bcb1f"]
+				},
+				"JacketSleave_DiffuseAlbedo": {
+					"ConstantVector1D_01_Value": ["feed9bd1a08bcb1f"]
+				},
+				"Shirt_RoughnessMin": {
+					"ConstantVector1D_14_Value": ["feed8134bc7b685b"]
+				},
+				"Shirt_NormalBump": {
+					"ConstantVector1D_06_Value": ["feed8134bc7b685b"]
+				},
+				"Shirt_DiffuseAlbedo": {
+					"ConstantVector1D_01_Value": ["feed8134bc7b685b"]
+				},
+				"TieRoughnessMin": {
+					"ConstantVector1D_04_Value": ["feed9fb71859556e"]
+				}
 			},
-			"exposedInterfaces": { "ZClothColliderGroupAspect": "feedca0643edab61", "ZBodyPartEntity": "feedca0643edab61" }
+			"exposedInterfaces": {
+				"ZClothColliderGroupAspect": "feedca0643edab61",
+				"ZBodyPartEntity": "feedca0643edab61"
+			}
 		},
 		"feeda3dbed08ce79": {
 			"parent": "feedf43a6c550096",
@@ -391,9 +603,19 @@
 			"factory": "[assembly:/_pro/characters/assets/_apparel/accessories/buttons/materials/buttons_01.mi].pc_entitytype",
 			"blueprint": "[assembly:/_pro/characters/assets/_apparel/accessories/buttons/materials/buttons_01.mi].pc_entityblueprint",
 			"properties": {
-				"ConstantVector1D_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_01_Value": { "type": "float32", "value": 0 },
-				"Clients": { "type": "TArray<SEntityTemplateReference>", "value": ["feedf43a6c550096"], "postInit": true }
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 0
+				},
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["feedf43a6c550096"],
+					"postInit": true
+				}
 			}
 		},
 		"feed9fb71859556e": {
@@ -402,7 +624,10 @@
 			"factory": "[assembly:/_pro/characters/assets/individuals/paris/philip/materials/male_reg_philip_01_tie_01.mi].pc_entitytype",
 			"blueprint": "[assembly:/_pro/characters/assets/individuals/paris/philip/materials/male_reg_philip_01_tie_01.mi].pc_entityblueprint",
 			"properties": {
-				"Texture2DCompoundNormal_01_enab": { "type": "bool", "value": true },
+				"Texture2DCompoundNormal_01_enab": {
+					"type": "bool",
+					"value": true
+				},
 				"Texture2DCompoundNormal_01": {
 					"type": "ZRuntimeResourceID",
 					"value": {
@@ -412,12 +637,18 @@
 				},
 				"Texture2D_01": {
 					"type": "ZRuntimeResourceID",
-					"value": { "resource": "000624CB1FF5477F", "type": "normal" }
+					"value": {
+						"resource": "000624CB1FF5477F",
+						"type": "normal"
+					}
 				},
 				"Texture2D_01_enab": { "type": "bool", "value": true },
 				"Texture2D_03": {
 					"type": "ZRuntimeResourceID",
-					"value": { "resource": "00F00F528D2A594B", "type": "normal" }
+					"value": {
+						"resource": "00F00F528D2A594B",
+						"type": "normal"
+					}
 				},
 				"Texture2D_03_enab": { "type": "bool", "value": true },
 				"Texture2DNormal_01": {
@@ -427,29 +658,98 @@
 						"type": "normal"
 					}
 				},
-				"Texture2DNormal_01_enab": { "type": "bool", "value": true },
-				"ConstantColorRGB_02_Value": { "type": "SColorRGB", "value": "#ffffff" },
-				"ConstantColorRGB_02_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eLeave" },
-				"ConstantColorRGB_05_Value": { "type": "SColorRGB", "value": "#898989" },
-				"ConstantColorRGB_05_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_01_Value": { "type": "float32", "value": 0.5 },
-				"ConstantVector1D_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_03_Value": { "type": "float32", "value": 3 },
-				"ConstantVector1D_03_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eLeave" },
-				"ConstantVector1D_04_Value": { "type": "float32", "value": 0 },
-				"ConstantVector1D_04_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_05_Value": { "type": "float32", "value": 1.5 },
-				"ConstantVector1D_05_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eLeave" },
-				"ConstantVector1D_06_Value": { "type": "float32", "value": 1 },
-				"ConstantVector1D_06_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_07_Value": { "type": "float32", "value": 0 },
-				"ConstantVector1D_07_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eLeave" },
-				"ConstantVector1D_08_Value": { "type": "float32", "value": 0.05000000074505806 },
-				"ConstantVector1D_08_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eLeave" },
-				"ConstantVector1D_09_Value": { "type": "float32", "value": 0.5 },
-				"ConstantVector1D_09_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eLeave" },
-				"ConstantVector1D_10_Value": { "type": "float32", "value": 0 },
-				"ConstantVector1D_10_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eLeave" },
+				"Texture2DNormal_01_enab": {
+					"type": "bool",
+					"value": true
+				},
+				"ConstantColorRGB_02_Value": {
+					"type": "SColorRGB",
+					"value": "#ffffff"
+				},
+				"ConstantColorRGB_02_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
+				"ConstantColorRGB_05_Value": {
+					"type": "SColorRGB",
+					"value": "#898989"
+				},
+				"ConstantColorRGB_05_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_03_Value": {
+					"type": "float32",
+					"value": 3
+				},
+				"ConstantVector1D_03_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
+				"ConstantVector1D_04_Value": {
+					"type": "float32",
+					"value": 0
+				},
+				"ConstantVector1D_04_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_05_Value": {
+					"type": "float32",
+					"value": 1.5
+				},
+				"ConstantVector1D_05_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
+				"ConstantVector1D_06_Value": {
+					"type": "float32",
+					"value": 1
+				},
+				"ConstantVector1D_06_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_07_Value": {
+					"type": "float32",
+					"value": 0
+				},
+				"ConstantVector1D_07_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
+				"ConstantVector1D_08_Value": {
+					"type": "float32",
+					"value": 0.05000000074505806
+				},
+				"ConstantVector1D_08_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
+				"ConstantVector1D_09_Value": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"ConstantVector1D_09_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
+				"ConstantVector1D_10_Value": {
+					"type": "float32",
+					"value": 0
+				},
+				"ConstantVector1D_10_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eLeave"
+				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["feedf43a6c550096", "feedc80896dbcfee"],
@@ -463,8 +763,14 @@
 			"factory": "[assembly:/_pro/characters/assets/_apparel/accessories/buttons/materials/buttons_03_shirt.mi].pc_entitytype",
 			"blueprint": "[assembly:/_pro/characters/assets/_apparel/accessories/buttons/materials/buttons_03_shirt.mi].pc_entityblueprint",
 			"properties": {
-				"Diffuse_Color_01_Value": { "type": "SColorRGB", "value": "#ffffff" },
-				"Diffuse_Color_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
+				"Diffuse_Color_01_Value": {
+					"type": "SColorRGB",
+					"value": "#ffffff"
+				},
+				"Diffuse_Color_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
 				"Active": { "type": "bool", "value": true },
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -479,16 +785,43 @@
 			"factory": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l02/suit_jackets/materials/male_reg_suit_jacket_01_open.mi].pc_entitytype",
 			"blueprint": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l02/suit_jackets/materials/male_reg_suit_jacket_01_open.mi].pc_entityblueprint",
 			"properties": {
-				"Diffuse_Color_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_01_Value": { "type": "float32", "value": 20 },
+				"Diffuse_Color_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 20
+				},
 				"Active": { "type": "bool", "value": true },
-				"ConstantVector1D_16_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_16_Value": { "type": "float32", "value": 0.5 },
-				"ConstantVector1D_03_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_03_Value": { "type": "float32", "value": 1.75 },
-				"ConstantVector1D_14_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_14_Value": { "type": "float32", "value": -0.25 },
+				"ConstantVector1D_16_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_16_Value": {
+					"type": "float32",
+					"value": 0.5
+				},
+				"ConstantVector1D_03_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_03_Value": {
+					"type": "float32",
+					"value": 1.75
+				},
+				"ConstantVector1D_14_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_14_Value": {
+					"type": "float32",
+					"value": -0.25
+				},
 				"Texture2D_01_enab": { "type": "bool", "value": true },
 				"Texture2D_01": {
 					"type": "ZRuntimeResourceID",
@@ -497,11 +830,26 @@
 						"type": "normal"
 					}
 				},
-				"Diffuse_Color_01_Value": { "type": "SColorRGB", "value": "#202020" },
-				"ConstantVector1D_15_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_15_Value": { "type": "float32", "value": 1.399999976158142 },
-				"ConstantVector1D_13_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_13_Value": { "type": "float32", "value": 0 },
+				"Diffuse_Color_01_Value": {
+					"type": "SColorRGB",
+					"value": "#202020"
+				},
+				"ConstantVector1D_15_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_15_Value": {
+					"type": "float32",
+					"value": 1.399999976158142
+				},
+				"ConstantVector1D_13_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_13_Value": {
+					"type": "float32",
+					"value": 0
+				},
 				"Texture2D_03_enab": { "type": "bool", "value": true },
 				"Texture2D_03": {
 					"type": "ZRuntimeResourceID",
@@ -510,13 +858,26 @@
 						"type": "normal"
 					}
 				},
-				"Texture2DNormal_01_enab": { "type": "bool", "value": true },
+				"Texture2DNormal_01_enab": {
+					"type": "bool",
+					"value": true
+				},
 				"Texture2DNormal_01": {
 					"type": "ZRuntimeResourceID",
-					"value": { "resource": "0051083125C5C45F", "type": "normal" }
+					"value": {
+						"resource": "0051083125C5C45F",
+						"type": "normal"
+					}
 				},
-				"ConstantVector1D_06_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"Clients": { "type": "TArray<SEntityTemplateReference>", "value": ["feedf43a6c550096"], "postInit": true }
+				"ConstantVector1D_06_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"Clients": {
+					"type": "TArray<SEntityTemplateReference>",
+					"value": ["feedf43a6c550096"],
+					"postInit": true
+				}
 			}
 		},
 		"feed8134bc7b685b": {
@@ -525,8 +886,14 @@
 			"factory": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/dress_shirt/materials/male_reg_dress_shirt_buttoned_up_01.mi].pc_entitytype",
 			"blueprint": "[assembly:/_pro/characters/assets/_apparel/male/volumes_l01/dress_shirt/materials/male_reg_dress_shirt_buttoned_up_01.mi].pc_entityblueprint",
 			"properties": {
-				"ConstantVector1D_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_01_Value": { "type": "float32", "value": 1 },
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 1
+				},
 				"Texture2D_01_enab": { "type": "bool", "value": true },
 				"Texture2D_03": {
 					"type": "ZRuntimeResourceID",
@@ -538,16 +905,43 @@
 				"Texture2D_03_enab": { "type": "bool", "value": true },
 				"Texture2D_01": {
 					"type": "ZRuntimeResourceID",
-					"value": { "resource": "002946207E5AFBE1", "type": "normal" }
+					"value": {
+						"resource": "002946207E5AFBE1",
+						"type": "normal"
+					}
 				},
-				"ConstantVector1D_13_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_13_Value": { "type": "float32", "value": 0 },
-				"ConstantVector1D_16_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_16_Value": { "type": "float32", "value": 1 },
-				"Diffuse_Color_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_14_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_06_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"Diffuse_Color_01_Value": { "type": "SColorRGB", "value": "#ffffff" },
+				"ConstantVector1D_13_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_13_Value": {
+					"type": "float32",
+					"value": 0
+				},
+				"ConstantVector1D_16_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_16_Value": {
+					"type": "float32",
+					"value": 1
+				},
+				"Diffuse_Color_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_14_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_06_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"Diffuse_Color_01_Value": {
+					"type": "SColorRGB",
+					"value": "#ffffff"
+				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["feedf43a6c550096", "feed6c0306c55b82"],
@@ -563,19 +957,43 @@
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
-					"value": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": -0, "y": 0, "z": -0 } }
+					"value": {
+						"position": { "x": 0, "y": 0, "z": 0 },
+						"rotation": { "x": -0, "y": 0, "z": -0 }
+					}
 				},
-				"ConstantVector1D_01_Value": { "type": "float32", "value": 1 },
+				"ConstantVector1D_01_Value": {
+					"type": "float32",
+					"value": 1
+				},
 				"Texture2D_01_enab": { "type": "bool", "value": true },
 				"Texture2D_01": {
 					"type": "ZRuntimeResourceID",
-					"value": { "resource": "004E7C9987695F20", "type": "normal" }
+					"value": {
+						"resource": "004E7C9987695F20",
+						"type": "normal"
+					}
 				},
-				"ConstantVector1D_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_14_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"ConstantVector1D_06_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
-				"Diffuse_Color_01_Value": { "type": "SColorRGB", "value": "#ffffff" },
-				"Diffuse_Color_01_Value_op": { "type": "IRenderMaterialEntity.EModifierOperation", "value": "eReplace" },
+				"ConstantVector1D_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_14_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"ConstantVector1D_06_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
+				"Diffuse_Color_01_Value": {
+					"type": "SColorRGB",
+					"value": "#ffffff"
+				},
+				"Diffuse_Color_01_Value_op": {
+					"type": "IRenderMaterialEntity.EModifierOperation",
+					"value": "eReplace"
+				},
 				"Clients": {
 					"type": "TArray<SEntityTemplateReference>",
 					"value": ["feedf43a6c550096", "feed6c0306c55b82"],
@@ -591,7 +1009,10 @@
 			"properties": {
 				"m_pMeshResource": {
 					"type": "ZRuntimeResourceID",
-					"value": { "resource": "00FE5C9DA84E5B7B", "type": "normal" }
+					"value": {
+						"resource": "00FE5C9DA84E5B7B",
+						"type": "normal"
+					}
 				},
 				"m_ClothColliders": {
 					"type": "TArray<SEntityTemplateReference>",
@@ -608,7 +1029,10 @@
 			"properties": {
 				"m_pMeshResource": {
 					"type": "ZRuntimeResourceID",
-					"value": { "resource": "00ADCB1F7A5DC938", "type": "normal" }
+					"value": {
+						"resource": "00ADCB1F7A5DC938",
+						"type": "normal"
+					}
 				}
 			}
 		},
@@ -620,7 +1044,10 @@
 			"properties": {
 				"m_pMeshResource": {
 					"type": "ZRuntimeResourceID",
-					"value": { "resource": "00A918A2FA87C82F", "type": "normal" }
+					"value": {
+						"resource": "00A918A2FA87C82F",
+						"type": "normal"
+					}
 				}
 			}
 		},
@@ -632,29 +1059,80 @@
 			"properties": {
 				"m_mTransform": {
 					"type": "SMatrix43",
-					"value": { "position": { "x": 0, "y": 0, "z": 0 }, "rotation": { "x": 48.83214, "y": 0, "z": -0 } }
+					"value": {
+						"position": { "x": 0, "y": 0, "z": 0 },
+						"rotation": { "x": 48.83214, "y": 0, "z": -0 }
+					}
 				},
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null }
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				}
 			},
 			"propertyAliases": {
 				"m_linkedEntity": [
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feedbeac01b14020" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feed6364b1106106" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feed5f32b376265e" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feed422d764a549c" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feed74d4f51ccce8" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feed6822fe17ab50" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feedd5803ec26797" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feedcf4aa986135a" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feedb616abd8f96a" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feed72900678ec52" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feeda274d700ab0f" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feeda816c3ab1455" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feed2dbef1c3dd38" },
-					{ "originalProperty": "m_linkedEntity", "originalEntity": "feed92f2a35cf601" }
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feedbeac01b14020"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feed6364b1106106"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feed5f32b376265e"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feed422d764a549c"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feed74d4f51ccce8"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feed6822fe17ab50"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feedd5803ec26797"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feedcf4aa986135a"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feedb616abd8f96a"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feed72900678ec52"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feeda274d700ab0f"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feeda816c3ab1455"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feed2dbef1c3dd38"
+					},
+					{
+						"originalProperty": "m_linkedEntity",
+						"originalEntity": "feed92f2a35cf601"
+					}
 				]
 			},
-			"exposedInterfaces": { "ZClothCollider": "feed67926e82d1c2", "ZClothColliderGroup": "feed67926e82d1c2" }
+			"exposedInterfaces": {
+				"ZClothCollider": "feed67926e82d1c2",
+				"ZClothColliderGroup": "feed67926e82d1c2"
+			}
 		},
 		"feeda816c3ab1455": {
 			"parent": "feed63337c521307",
@@ -663,17 +1141,31 @@
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_BoneName": { "type": "ZString", "value": "Spine1" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
-				"m_fRadius": { "type": "float32", "value": 0.12999999523162842 },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.12999999523162842
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": -0.032909, "y": 0.029702, "z": 0.034492 },
+						"position": {
+							"x": -0.032909,
+							"y": 0.029702,
+							"z": 0.034492
+						},
 						"rotation": { "x": -0.031283498, "y": 0, "z": 0 }
 					}
 				},
 				"m_bEnabled": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed72900678ec52": {
@@ -683,18 +1175,36 @@
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_BoneName": { "type": "ZString", "value": "Spine" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
-				"m_fRadius": { "type": "float32", "value": 0.12999999523162842 },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.12999999523162842
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 0, "y": 0.029742, "z": -0.045733 },
-						"rotation": { "x": -0.046352327, "y": 0.050477624, "z": -0.055920735 }
+						"position": {
+							"x": 0,
+							"y": 0.029742,
+							"z": -0.045733
+						},
+						"rotation": {
+							"x": -0.046352327,
+							"y": 0.050477624,
+							"z": -0.055920735
+						}
 					}
 				},
 				"m_bEnabled": { "type": "bool", "value": true },
 				"m_bCollisionGroup0": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed6364b1106106": {
@@ -703,17 +1213,31 @@
 			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
-				"m_fRadius": { "type": "float32", "value": 0.09000000357627869 },
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.09000000357627869
+				},
 				"m_BoneName": { "type": "ZString", "value": "R_Calf" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 0.001331212, "y": -0.01014099, "z": -0.00234 },
+						"position": {
+							"x": 0.001331212,
+							"y": -0.01014099,
+							"z": -0.00234
+						},
 						"rotation": { "x": -0, "y": 0, "z": -0 }
 					}
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed6822fe17ab50": {
@@ -722,17 +1246,34 @@
 			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
-				"m_fRadius": { "type": "float32", "value": 0.1340000033378601 },
-				"m_BoneName": { "type": "ZString", "value": "LThighTwist" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.1340000033378601
+				},
+				"m_BoneName": {
+					"type": "ZString",
+					"value": "LThighTwist"
+				},
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 0.00105, "y": 0.013353, "z": 0.041765 },
+						"position": {
+							"x": 0.00105,
+							"y": 0.013353,
+							"z": 0.041765
+						},
 						"rotation": { "x": -0, "y": 0, "z": -0 }
 					}
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed92f2a35cf601": {
@@ -741,18 +1282,36 @@
 			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
-				"m_fRadius": { "type": "float32", "value": 0.12999999523162842 },
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.12999999523162842
+				},
 				"m_BoneName": { "type": "ZString", "value": "Pelvis" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 0.036495, "y": 0.018399, "z": -0.056606 },
-						"rotation": { "x": -0.057696834, "y": 0, "z": -0.055978008 }
+						"position": {
+							"x": 0.036495,
+							"y": 0.018399,
+							"z": -0.056606
+						},
+						"rotation": {
+							"x": -0.057696834,
+							"y": 0,
+							"z": -0.055978008
+						}
 					}
 				},
 				"m_bEnabled": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed5f32b376265e": {
@@ -761,18 +1320,35 @@
 			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
-				"m_fRadius": { "type": "float32", "value": 0.12999999523162842 },
-				"m_BoneName": { "type": "ZString", "value": "LThighTwist1" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.12999999523162842
+				},
+				"m_BoneName": {
+					"type": "ZString",
+					"value": "LThighTwist1"
+				},
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 0.054472, "y": 0.016684, "z": 0.004368 },
+						"position": {
+							"x": 0.054472,
+							"y": 0.016684,
+							"z": 0.004368
+						},
 						"rotation": { "x": -0, "y": 0.019767042, "z": -0 }
 					}
 				},
 				"m_bCollisionGroup0": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed74d4f51ccce8": {
@@ -781,17 +1357,34 @@
 			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
-				"m_fRadius": { "type": "float32", "value": 0.1340000033378601 },
-				"m_BoneName": { "type": "ZString", "value": "RThighTwist" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.1340000033378601
+				},
+				"m_BoneName": {
+					"type": "ZString",
+					"value": "RThighTwist"
+				},
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 0.001202, "y": 0.01527, "z": -0.041542 },
+						"position": {
+							"x": 0.001202,
+							"y": 0.01527,
+							"z": -0.041542
+						},
 						"rotation": { "x": 0.013980169, "y": 0, "z": -0 }
 					}
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feeda274d700ab0f": {
@@ -801,18 +1394,36 @@
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_BoneName": { "type": "ZString", "value": "Spine" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
-				"m_fRadius": { "type": "float32", "value": 0.12999999523162842 },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.12999999523162842
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": -0.000003, "y": 0.031209, "z": 0.042781 },
-						"rotation": { "x": -0.057696834, "y": 0, "z": -0.055978008 }
+						"position": {
+							"x": -0.000003,
+							"y": 0.031209,
+							"z": 0.042781
+						},
+						"rotation": {
+							"x": -0.057696834,
+							"y": 0,
+							"z": -0.055978008
+						}
 					}
 				},
 				"m_bEnabled": { "type": "bool", "value": true },
 				"m_bCollisionGroup0": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feedd5803ec26797": {
@@ -821,18 +1432,36 @@
 			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
-				"m_fRadius": { "type": "float32", "value": 0.12999999523162842 },
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.12999999523162842
+				},
 				"m_BoneName": { "type": "ZString", "value": "Pelvis" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 0.0365, "y": 0.018399, "z": 0.054156 },
-						"rotation": { "x": -0.057696834, "y": 0, "z": -0.055978008 }
+						"position": {
+							"x": 0.0365,
+							"y": 0.018399,
+							"z": 0.054156
+						},
+						"rotation": {
+							"x": -0.057696834,
+							"y": 0,
+							"z": -0.055978008
+						}
 					}
 				},
 				"m_bEnabled": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feedbeac01b14020": {
@@ -841,17 +1470,31 @@
 			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
-				"m_fRadius": { "type": "float32", "value": 0.09000000357627869 },
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.09000000357627869
+				},
 				"m_BoneName": { "type": "ZString", "value": "L_Calf" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 0.001286185, "y": -0.009988, "z": -0.007673 },
+						"position": {
+							"x": 0.001286185,
+							"y": -0.009988,
+							"z": -0.007673
+						},
 						"rotation": { "x": -0, "y": 0, "z": -0 }
 					}
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed0ca337ea5d0d": {
@@ -863,7 +1506,11 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": -0.0000001290656, "y": 0.000000002171458, "z": 0 },
+						"position": {
+							"x": -0.0000001290656,
+							"y": 0.000000002171458,
+							"z": 0
+						},
 						"rotation": { "x": -0, "y": 0, "z": -0 }
 					}
 				},
@@ -883,7 +1530,11 @@
 					],
 					"postInit": true
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed67926e82d1c2": {
@@ -894,10 +1545,18 @@
 			"properties": {
 				"m_ClothColliders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["feed0ca337ea5d0d", "feedeed936dd31ec", "feed26bd62dad5f0"],
+					"value": [
+						"feed0ca337ea5d0d",
+						"feedeed936dd31ec",
+						"feed26bd62dad5f0"
+					],
 					"postInit": true
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feedcf4aa986135a": {
@@ -907,17 +1566,35 @@
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_BoneName": { "type": "ZString", "value": "Spine2" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
-				"m_fRadius": { "type": "float32", "value": 0.14000000059604645 },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.14000000059604645
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": -0.034867, "y": 0.024688, "z": -0.040303 },
-						"rotation": { "x": 0.60751903, "y": 0.04131031, "z": 7.778161 }
+						"position": {
+							"x": -0.034867,
+							"y": 0.024688,
+							"z": -0.040303
+						},
+						"rotation": {
+							"x": 0.60751903,
+							"y": 0.04131031,
+							"z": 7.778161
+						}
 					}
 				},
 				"m_bEnabled": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed422d764a549c": {
@@ -926,17 +1603,34 @@
 			"factory": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entitytype",
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
-				"m_fRadius": { "type": "float32", "value": 0.12999999523162842 },
-				"m_BoneName": { "type": "ZString", "value": "RThighTwist1" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.12999999523162842
+				},
+				"m_BoneName": {
+					"type": "ZString",
+					"value": "RThighTwist1"
+				},
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": 0.054001, "y": 0.009704, "z": -0.008274 },
+						"position": {
+							"x": 0.054001,
+							"y": 0.009704,
+							"z": -0.008274
+						},
 						"rotation": { "x": 0.019767042, "y": 0, "z": -0 }
 					}
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed2dbef1c3dd38": {
@@ -946,17 +1640,35 @@
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_BoneName": { "type": "ZString", "value": "Spine2" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
-				"m_fRadius": { "type": "float32", "value": 0.14000000059604645 },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.14000000059604645
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": -0.034869, "y": 0.024684, "z": 0.040442 },
-						"rotation": { "x": 0.72183186, "y": 0.049159817, "z": 7.789388 }
+						"position": {
+							"x": -0.034869,
+							"y": 0.024684,
+							"z": 0.040442
+						},
+						"rotation": {
+							"x": 0.72183186,
+							"y": 0.049159817,
+							"z": 7.789388
+						}
 					}
 				},
 				"m_bEnabled": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feedeed936dd31ec": {
@@ -968,16 +1680,28 @@
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": -0.0000001290656, "y": 0.000000002171458, "z": 0 },
+						"position": {
+							"x": -0.0000001290656,
+							"y": 0.000000002171458,
+							"z": 0
+						},
 						"rotation": { "x": -0, "y": 0, "z": -0 }
 					}
 				},
 				"m_Spheres": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["feed72900678ec52", "feedb616abd8f96a", "feedcf4aa986135a"],
+					"value": [
+						"feed72900678ec52",
+						"feedb616abd8f96a",
+						"feedcf4aa986135a"
+					],
 					"postInit": true
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feed26bd62dad5f0": {
@@ -988,16 +1712,28 @@
 			"properties": {
 				"m_Spheres": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["feeda274d700ab0f", "feeda816c3ab1455", "feed2dbef1c3dd38"]
+					"value": [
+						"feeda274d700ab0f",
+						"feeda816c3ab1455",
+						"feed2dbef1c3dd38"
+					]
 				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": -0.0000001290656, "y": 0.000000002171458, "z": 0 },
+						"position": {
+							"x": -0.0000001290656,
+							"y": 0.000000002171458,
+							"z": 0
+						},
 						"rotation": { "x": -0, "y": 0, "z": -0 }
 					}
 				},
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		},
 		"feedb616abd8f96a": {
@@ -1007,17 +1743,31 @@
 			"blueprint": "[assembly:/templates/aspectdummy.aspect]([modules:/zclothsphere.class].entitytype,[modules:/zboneattachaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_BoneName": { "type": "ZString", "value": "Spine1" },
-				"m_linkedEntity": { "type": "SEntityTemplateReference", "value": null },
-				"m_fRadius": { "type": "float32", "value": 0.12999999523162842 },
+				"m_linkedEntity": {
+					"type": "SEntityTemplateReference",
+					"value": null
+				},
+				"m_fRadius": {
+					"type": "float32",
+					"value": 0.12999999523162842
+				},
 				"m_mTransform": {
 					"type": "SMatrix43",
 					"value": {
-						"position": { "x": -0.033247, "y": 0.029588, "z": -0.037715 },
+						"position": {
+							"x": -0.033247,
+							"y": 0.029588,
+							"z": -0.037715
+						},
 						"rotation": { "x": -0.031283498, "y": 0, "z": 0 }
 					}
 				},
 				"m_bEnabled": { "type": "bool", "value": true },
-				"m_eidParent": { "type": "SEntityTemplateReference", "value": "feed63337c521307", "postInit": true }
+				"m_eidParent": {
+					"type": "SEntityTemplateReference",
+					"value": "feed63337c521307",
+					"postInit": true
+				}
 			}
 		}
 	},
